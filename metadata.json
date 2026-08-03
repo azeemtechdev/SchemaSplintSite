@@ -1,0 +1,6 @@
+{
+  "name": "SchemaSplint",
+  "description": "Professional documentation for SchemaSplint — Python library to validate and auto-repair JSON output from LLMs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

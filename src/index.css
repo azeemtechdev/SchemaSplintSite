@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Diagnostic Console palette — grounded in the repair/diff metaphor */
+  --color-ink-50: #fafaf9;
+  --color-ink-100: #f5f5f4;
+  --color-ink-200: #e7e5e4;
+  --color-ink-300: #d6d3d1;
+  --color-ink-400: #a8a29e;
+  --color-ink-500: #78716c;
+  --color-ink-600: #57534e;
+  --color-ink-700: #44403c;
+  --color-ink-800: #292524;
+  --color-ink-900: #1c1917;
+  --color-ink-950: #0c0a09;
+
+  --color-copper-50: #fbf4ed;
+  --color-copper-100: #f5e3d2;
+  --color-copper-200: #eac7a8;
+  --color-copper-300: #dda87d;
+  --color-copper-400: #cf8a5c;
+  --color-copper-500: #c2703d;
+  --color-copper-600: #a85a2d;
+  --color-copper-700: #874624;
+  --color-copper-800: #63341c;
+  --color-copper-900: #452513;
+  --color-copper-950: #2a160b;
+
+  --color-signal-green-50: #eef8f2;
+  --color-signal-green-100: #d7efe1;
+  --color-signal-green-200: #addfc3;
+  --color-signal-green-300: #82cca5;
+  --color-signal-green-400: #6bbf8e;
+  --color-signal-green-500: #4a9b6e;
+  --color-signal-green-600: #3a7d57;
+  --color-signal-green-700: #2c5f42;
+  --color-signal-green-800: #1f452f;
+  --color-signal-green-900: #142e1f;
+  --color-signal-green-950: #0b1a12;
+
+  --color-signal-red-50: #fbeeec;
+  --color-signal-red-100: #f6d7d1;
+  --color-signal-red-200: #e9ac9e;
+  --color-signal-red-300: #dc816d;
+  --color-signal-red-400: #cd5c47;
+  --color-signal-red-500: #b4483a;
+  --color-signal-red-600: #94382d;
+  --color-signal-red-700: #742b22;
+  --color-signal-red-800: #521e18;
+  --color-signal-red-900: #34130f;
+  --color-signal-red-950: #1d0a08;
+
+  --font-display: 'JetBrains Mono', ui-monospace, monospace;
+  --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background-color: rgba(194, 112, 61, 0.25);
+    color: inherit;
+  }
+}
+
+/* Diagnostic Console — subtle grid texture on the dark background */
+html.dark {
+  background-image:
+    radial-gradient(at 50% 0%, rgba(194, 112, 61, 0.06) 0px, transparent 50%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+  background-size: 100% 100%, 32px 32px, 32px 32px;
+}
+
